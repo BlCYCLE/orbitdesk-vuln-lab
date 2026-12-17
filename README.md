@@ -1,10 +1,13 @@
 # Orbitdesk: Vulnerable Multi-Tenant B2B SaaS & AI Workspace Lab
 
+> [!CAUTION]
+> **Purpose and disclaimer: intentionally vulnerable, for local training only.**
+> This is a local practice environment, **deliberately built with security vulnerabilities** for education and for validating in-house security testing (penetration testing). The insecure code is intentional and is not an example to follow.
+> **Do not use it in production**, and do not deploy it to any public or shared network. Run it on `127.0.0.1` only, and test only systems you own or are authorized to test.
+
 Orbitdesk is a fictional B2B SaaS workspace app with a built-in AI assistant. It is **intentionally vulnerable** and exists only for security training. It reproduces bug classes that show up often in real SaaS bug bounty programs: broken tenant isolation, OAuth misconfiguration, and indirect prompt injection against an LLM agent.
 
-> **Warning:** Run it on `127.0.0.1` only. Do not deploy it to a server or expose it to any network. Every secret, key and flag in this repository is fake.
-
-The app is self-contained. It makes no outbound network calls and does not call any real LLM API. The AI assistant is a deterministic, rule-based simulated agent. The OAuth client, the attacker receiver and the webhook receivers are routes inside the app under `/lab/...`.
+Every secret, key and flag in this repository is fake. The app is self-contained. It makes no outbound network calls and does not call any real LLM API. The AI assistant is a deterministic, rule-based simulated agent. The OAuth client, the attacker receiver and the webhook receivers are routes inside the app under `/lab/...`.
 
 ## Quick start
 
