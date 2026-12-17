@@ -1,9 +1,12 @@
 # Orbitdesk: Vulnerable Multi-Tenant B2B SaaS & AI Workspace Lab
 
 > [!CAUTION]
-> **Purpose and disclaimer: intentionally vulnerable, for local training only.**
+> **Purpose & Legal Disclaimer (Educational & Authorized Testing Only)**
 > This is a local practice environment, **deliberately built with security vulnerabilities** for education and for validating in-house security testing (penetration testing). The insecure code is intentional and is not an example to follow.
-> **Do not use it in production**, and do not deploy it to any public or shared network. Run it on `127.0.0.1` only, and test only systems you own or are authorized to test.
+> **Do not use it in production**, and do not deploy it to any public or shared network. Run it on `127.0.0.1` only.
+> **Only test systems you own or have explicit written permission (LOA/RoE) to test.** Unauthorized testing against third-party systems is illegal.
+> - **KR:** 본인 소유이거나 명시적인 사전 서면 인가(LOA/RoE)를 받은 시스템에서만 테스트하세요. 허가되지 않은 대상에 대한 무단 점검은 불법(정보통신망법 제48조 위반)입니다.
+> - **JP:** ご自身が所有するか、明示的な事前書面承認（LOA/RoE）を得たシステムのみをテストしてください。許可のない第三者システムへのテストは違法（不正アクセス禁止法違反等）です。
 
 Orbitdesk is a fictional B2B SaaS workspace app with a built-in AI assistant. It is **intentionally vulnerable** and exists only for security training. It reproduces bug classes that show up often in real SaaS bug bounty programs: broken tenant isolation, OAuth misconfiguration, and indirect prompt injection against an LLM agent.
 
